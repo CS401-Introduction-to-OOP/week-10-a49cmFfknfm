@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "C6/LFEQRFGo=",
+  "success": true,
+  "projectFilePath": "/home/h1hs/RiderProjects/week-10-a49cmFfknfm/W10/W10.csproj",
+  "expectedPackageFiles": [
+    "/home/h1hs/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.4/microsoft.aspnetcore.app.ref.10.0.4.nupkg.sha512"
+  ],
+  "logs": []
+}
