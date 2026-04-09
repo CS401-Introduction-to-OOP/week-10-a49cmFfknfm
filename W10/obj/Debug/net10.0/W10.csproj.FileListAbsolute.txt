@@ -1,0 +1,15 @@
+/home/h1hs/RiderProjects/week-10-a49cmFfknfm/W10/bin/Debug/net10.0/W10
+/home/h1hs/RiderProjects/week-10-a49cmFfknfm/W10/bin/Debug/net10.0/W10.deps.json
+/home/h1hs/RiderProjects/week-10-a49cmFfknfm/W10/bin/Debug/net10.0/W10.runtimeconfig.json
+/home/h1hs/RiderProjects/week-10-a49cmFfknfm/W10/bin/Debug/net10.0/W10.dll
+/home/h1hs/RiderProjects/week-10-a49cmFfknfm/W10/bin/Debug/net10.0/W10.pdb
+/home/h1hs/RiderProjects/week-10-a49cmFfknfm/W10/obj/Debug/net10.0/W10.GeneratedMSBuildEditorConfig.editorconfig
+/home/h1hs/RiderProjects/week-10-a49cmFfknfm/W10/obj/Debug/net10.0/W10.AssemblyInfoInputs.cache
+/home/h1hs/RiderProjects/week-10-a49cmFfknfm/W10/obj/Debug/net10.0/W10.AssemblyInfo.cs
+/home/h1hs/RiderProjects/week-10-a49cmFfknfm/W10/obj/Debug/net10.0/W10.csproj.CoreCompileInputs.cache
+/home/h1hs/RiderProjects/week-10-a49cmFfknfm/W10/obj/Debug/net10.0/W10.sourcelink.json
+/home/h1hs/RiderProjects/week-10-a49cmFfknfm/W10/obj/Debug/net10.0/W10.dll
+/home/h1hs/RiderProjects/week-10-a49cmFfknfm/W10/obj/Debug/net10.0/refint/W10.dll
+/home/h1hs/RiderProjects/week-10-a49cmFfknfm/W10/obj/Debug/net10.0/W10.pdb
+/home/h1hs/RiderProjects/week-10-a49cmFfknfm/W10/obj/Debug/net10.0/W10.genruntimeconfig.cache
+/home/h1hs/RiderProjects/week-10-a49cmFfknfm/W10/obj/Debug/net10.0/ref/W10.dll
